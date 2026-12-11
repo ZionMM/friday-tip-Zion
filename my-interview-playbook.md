@@ -19,13 +19,14 @@ Your personal cheat sheet for Yoodli assessments and real interviews. Write it i
 ## Phrases that work for me
 
 - "I expect this to print ___, because ___."
-- 
+- "Give me a moment to read the code."
 
 ## When I'm stuck
 
 - "Here's what I know… so my best guess is… next I'd check…"
-- 
+-  "I’ll follow one value through the code and say what I know before making a prediction."
 
 ## Reminders before an interview
 
-- 
+- State the **exact output** before explaining it.
+- Use precise terms and explain **why** I expect that result.
